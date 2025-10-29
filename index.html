@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Results Summary Component</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="bg-[#ecf2ff] min-h-screen flex items-center justify-center font-[Hanken_Grotesk]"
+  >
+    <div
+      class="bg-white rounded-3xl shadow-lg max-w-3xl flex flex-col md:flex-row overflow-hidden"
+    >
+      <!-- Left side -->
+      <div
+        class="bg-gradient-to-b from-[#7755FF] to-[#2F2CE9] text-center text-white flex flex-col items-center justify-center p-8 md:w-1/2 rounded-b-3xl md:rounded-3xl"
+      >
+        <h2 class="text-gray-300 mb-6 text-lg">Your Result</h2>
+        <div
+          class="bg-gradient-to-b from-[#4D21C9] to-[#2F2CE9] w-36 h-36 rounded-full flex flex-col justify-center items-center mb-6"
+        >
+          <h1 class="text-6xl font-extrabold">76</h1>
+          <p class="text-gray-300">of 100</p>
+        </div>
+        <h3 class="text-2xl font-bold mb-3">Great</h3>
+        <p class="text-gray-300 max-w-[220px] text-sm">
+          You scored higher than 65% of the people who have taken these tests.
+        </p>
+      </div>
+
+      <!-- Right side -->
+      <div class="p-8 md:w-1/2 flex flex-col justify-center">
+        <h2 class="text-gray-800 font-bold text-lg mb-6">Summary</h2>
+
+        <div class="space-y-4 mb-6">
+          <!-- Reaction -->
+          <div
+            class="flex justify-between items-center bg-red-50 text-red-700 p-3 rounded-lg"
+          >
+            <div class="flex items-center gap-2">
+              <img
+                src="./assets/images/icon-reaction.svg"
+                alt="Reaction"
+                class="w-5 h-5"
+              />
+              <span>Reaction</span>
+            </div>
+            <span class="font-bold"
+              >80 <span class="text-gray-400">/ 100</span></span
+            >
+          </div>
+
+          <!-- Memory -->
+          <div
+            class="flex justify-between items-center bg-yellow-50 text-yellow-700 p-3 rounded-lg"
+          >
+            <div class="flex items-center gap-2">
+              <img
+                src="./assets/images/icon-memory.svg"
+                alt="Memory"
+                class="w-5 h-5"
+              />
+              <span>Memory</span>
+            </div>
+            <span class="font-bold"
+              >92 <span class="text-gray-400">/ 100</span></span
+            >
+          </div>
+
+          <!-- Verbal -->
+          <div
+            class="flex justify-between items-center bg-green-50 text-green-700 p-3 rounded-lg"
+          >
+            <div class="flex items-center gap-2">
+              <img
+                src="./assets/images/icon-verbal.svg"
+                alt="Verbal"
+                class="w-5 h-5"
+              />
+              <span>Verbal</span>
+            </div>
+            <span class="font-bold"
+              >61 <span class="text-gray-400">/ 100</span></span
+            >
+          </div>
+
+          <!-- Visual -->
+          <div
+            class="flex justify-between items-center bg-blue-50 text-blue-700 p-3 rounded-lg"
+          >
+            <div class="flex items-center gap-2">
+              <img
+                src="./assets/images/icon-visual.svg"
+                alt="Visual"
+                class="w-5 h-5"
+              />
+              <span>Visual</span>
+            </div>
+            <span class="font-bold"
+              >72 <span class="text-gray-400">/ 100</span></span
+            >
+          </div>
+        </div>
+
+        <button
+          class="bg-[#303B59] text-white py-3 rounded-full hover:bg-gradient-to-b hover:from-[#7755FF] hover:to-[#2F2CE9] transition"
+        >
+          Continue
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
